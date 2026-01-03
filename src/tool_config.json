@@ -1,0 +1,5 @@
+{
+  "description": "This tool tell the current time.",
+  "name": "what_time_is_it",
+  "tool_class": "what_time_is_it.TimeTellerTool"
+}
